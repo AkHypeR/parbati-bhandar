@@ -580,6 +580,11 @@ export function CustomerStorefront({
         </div>
       </header>
 
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-center gap-2 border-b border-emerald-100 bg-emerald-50/90 px-3 py-2.5 text-center text-xs font-semibold text-emerald-900 sm:text-sm" role="note" aria-label="FSSAI registration information">
+        <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-700" />
+        <span>FSSAI Basic Registration No.: <strong className="tabular-nums tracking-wide">22826197000648</strong></span>
+      </div>
+
       {isQuickMenuOpen && (
         <div className="pb-quick-menu-layer" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setIsQuickMenuOpen(false); }}>
           <aside className="pb-quick-menu" role="dialog" aria-modal="true" aria-label="Parbati Vandar menu">
