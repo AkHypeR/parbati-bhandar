@@ -1687,6 +1687,9 @@ export function CustomerStorefront({
             <p className="text-xs text-slate-500">
               {storeSettings.address} • Phone: {storeSettings.phone}
             </p>
+            <p className="text-xs font-semibold text-slate-600">
+              FSSAI Registration No.: 22826197000648
+            </p>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-2.5">
